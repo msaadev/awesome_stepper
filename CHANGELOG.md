@@ -1,3 +1,7 @@
+## 1.1.1
+
+* Analysis stays clean on Flutter 3.50: the deprecated `package:flutter/material.dart` import is kept on purpose (so widgets share types with apps built on Flutter's `MaterialApp`) and marked as such. No API changes.
+
 ## 1.1.0
 
 * Every public member is documented (`public_member_api_docs` is on), so hovering any field or

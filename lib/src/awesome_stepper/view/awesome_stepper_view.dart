@@ -4,6 +4,9 @@ import 'dart:ui' show DisplayFeatureType;
 import 'package:awesome_stepper/src/awesome_stepper/model/awesome_stepper_item.dart';
 import 'package:awesome_stepper/src/awesome_stepper/model/awesome_stepper_theme.dart';
 import 'package:awesome_stepper/src/awesome_stepper/view/stepper_headers.dart';
+// Stays on flutter/material (not material_ui) so widgets share types with apps
+// built on Flutter's MaterialApp; switch when Flutter itself moves.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 

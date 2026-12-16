@@ -1,5 +1,8 @@
 import 'dart:ui' show lerpDouble;
 
+// Stays on flutter/material (not material_ui) so widgets share types with apps
+// built on Flutter's MaterialApp; switch when Flutter itself moves.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 
 /// App-wide defaults for every `AwesomeStepper` and `AwesomeStepIndicator`.
